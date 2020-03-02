@@ -214,12 +214,20 @@ Results
 Results on the SICK Dataset
 ---------------------------
 
-<img src="sick_pear.png" title="fig:sick_pear.png" alt="sick_pear.png" width="900" /> <img src="sick_spear.png" title="fig:sick_spear.png" alt="sick_spear.png" width="900" /> <img src="sick_mse.png" title="fig:sick_mse.png" alt="sick_mse.png" width="900" /> <img src="sick_train.png" title="fig:sick_train.png" alt="sick_train.png" width="900" /> <img src="sick_run.png" title="fig:sick_run.png" alt="sick_run.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sick_pear.png" title="fig:sick_pear.png" alt="sick_pear.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sick_spear.png" title="fig:sick_spear.png" alt="sick_spear.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sick_mse.png" title="fig:sick_mse.png" alt="sick_mse.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sick_train.png" title="fig:sick_train.png" alt="sick_train.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sick_run.png" title="fig:sick_run.png" alt="sick_run.png" width="900" />
 
 Results on the STS Dataset
 --------------------------
 
-<img src="sts_pear.png" title="fig:sts_pear.png" alt="sts_pear.png" width="900" /> <img src="sts_spear.png" title="fig:sts_spear.png" alt="sts_spear.png" width="900" /> <img src="sts_mse.png" title="fig:sts_mse.png" alt="sts_mse.png" width="900" /> <img src="sts_train.png" title="fig:sts_train.png" alt="sts_train.png" width="900" /> <img src="sts_run.png" title="fig:sts_run.png" alt="sts_run.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sts_pear.png" title="fig:sts_pear.png" alt="sts_pear.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sts_spear.png" title="fig:sts_spear.png" alt="sts_spear.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sts_mse.png" title="fig:sts_mse.png" alt="sts_mse.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sts_train.png" title="fig:sts_train.png" alt="sts_train.png" width="900" />
+<img src="https://github.com/mylius/npl_similiarity_benchmark/blob/master/figs/sts_run.png" title="fig:sts_run.png" alt="sts_run.png" width="900" />
 
 Results in table format
 -----------------------
@@ -369,7 +377,7 @@ Improvements
 
 ### Calculating Scores
 
-![Complex result of annotation](complex_ranking.png "fig:Complex result of annotation") ![Scoring example for complex result of annotation](ranked_complex_ranking.png "fig:Scoring example for complex result of annotation") The results for each reference sentence of the annotator can be interpreted as a directed weighted graph:
+The results for each reference sentence of the annotator can be interpreted as a directed weighted graph:
 
 Nodes: Compared Sentences
 Edges: From a node that is less likely to the reference to the one that is more likely
