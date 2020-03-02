@@ -95,7 +95,7 @@ This function needs to be implemented! It receives the strings in the data set o
 
 #### Metrics
 
-![Euclidean vs. Cosine Distance](eucos.png "fig:Euclidean vs. Cosine Distance") For the bag of words model implementations the following 3 similarity metrics were implemented:
+For the bag of words model implementations the following 3 similarity metrics were implemented:
 
 -   Cosine similarity: $\\frac{AB}{\\|A\\|\\|B\\|}$
 -   Jaccard similarity: $\\frac{A\\cap B}{A\\cup B}$
